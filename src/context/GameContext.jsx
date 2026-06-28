@@ -84,6 +84,12 @@ export function GameProvider({ children }) {
     }
   }, [error]);
 
+  const logout = () => {
+    clearSession();
+    setClientRole(null);
+    setClientName('');
+  };
+
   const value = useMemo(() => ({
     gameState,
     clientRole,
@@ -91,6 +97,7 @@ export function GameProvider({ children }) {
     showResetModal,
     setShowResetModal,
     socket,
+    logout,
   }), [gameState, clientRole, clientName, showResetModal]);
 
   return <GameContext.Provider value={value}>{children}</GameContext.Provider>;

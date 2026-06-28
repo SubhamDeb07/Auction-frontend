@@ -53,3 +53,45 @@
   text-transform: uppercase;
   letter-spacing: 0.05em;
 }
+
+.arena-header__right {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.arena-header__user {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.25rem 0.5rem 0.25rem 0.75rem;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: 0.5rem;
+}
+
+.arena-header__username {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  max-width: 8rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.arena-header__btn--logout {
+  background: transparent;
+  border: 1px solid #f87171;
+  color: #f87171;
+  font-size: 0.7rem;
+  padding: 0.2rem 0.5rem;
+  border-radius: 0.375rem;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+
+.arena-header__btn--logout:hover {
+  background: #f87171;
+  color: white;
+}

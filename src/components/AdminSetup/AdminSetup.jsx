@@ -6,7 +6,7 @@ import '../../styles/components/AdminSetup.css';
 const DEFAULT_MIN_RATINGS = { GK: 87, DF: 84, CM: 84, ST: 85 };
 
 function AdminSetup() {
-  const { socket, gameState } = useGame();
+  const { socket, gameState, logout } = useGame();
 
   // Player upload state
   const [file, setFile] = useState(null);
@@ -188,14 +188,19 @@ function AdminSetup() {
         </div>
       </div>
 
-      <button
-        type="button"
-        className="admin-setup__launch"
-        onClick={handleLaunch}
-        disabled={launching || (!playersAlreadyLoaded && !uploadDone)}
-      >
-        {launching ? 'Launching...' : '🚀 Launch Auction Room'}
-      </button>
+      <div className="admin-setup__footer">
+        <button
+          type="button"
+          className="admin-setup__launch"
+          onClick={handleLaunch}
+          disabled={launching || (!playersAlreadyLoaded && !uploadDone)}
+        >
+          {launching ? 'Launching...' : '🚀 Launch Auction Room'}
+        </button>
+        <button type="button" className="admin-setup__logout" onClick={logout}>
+          Logout
+        </button>
+      </div>
     </div>
   );
 }

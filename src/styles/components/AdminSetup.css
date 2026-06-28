@@ -163,6 +163,36 @@
 .admin-setup__launch:hover { background: #facc15; }
 .admin-setup__launch:disabled { opacity: 0.4; pointer-events: none; }
 
+.admin-setup__footer {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+  margin-top: 0.5rem;
+}
+
+.admin-setup__footer .admin-setup__launch {
+  flex: 1;
+  margin-top: 0;
+}
+
+.admin-setup__logout {
+  padding: 0.85rem 1.25rem;
+  border: 1px solid #f87171;
+  border-radius: 0.5rem;
+  background: transparent;
+  color: #f87171;
+  font-weight: 700;
+  font-size: 0.85rem;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.15s, color 0.15s;
+}
+
+.admin-setup__logout:hover {
+  background: #f87171;
+  color: white;
+}
+
 @media (max-width: 640px) {
   .admin-setup__grid { grid-template-columns: 1fr; }
   .admin-setup__ratings-grid { grid-template-columns: repeat(2, 1fr); }

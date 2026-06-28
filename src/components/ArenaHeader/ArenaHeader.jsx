@@ -3,7 +3,7 @@ import { exportDraftData } from '../../utils/excelParser';
 import '../../styles/components/ArenaHeader.css';
 
 function ArenaHeader() {
-  const { gameState, clientRole, setShowResetModal, socket } = useGame();
+  const { gameState, clientRole, clientName, setShowResetModal, socket, logout } = useGame();
   const isAdmin = clientRole === 'admin';
 
   const handleExport = async () => {
@@ -37,9 +37,17 @@ function ArenaHeader() {
         </div>
       )}
 
-      <button type="button" className="arena-header__btn arena-header__btn--export" onClick={handleExport}>
-        Export Rosters
-      </button>
+      <div className="arena-header__right">
+        <button type="button" className="arena-header__btn arena-header__btn--export" onClick={handleExport}>
+          Export Rosters
+        </button>
+        <div className="arena-header__user">
+          <span className="arena-header__username">{clientName}</span>
+          <button type="button" className="arena-header__btn arena-header__btn--logout" onClick={logout}>
+            Logout
+          </button>
+        </div>
+      </div>
     </div>
   );
 }

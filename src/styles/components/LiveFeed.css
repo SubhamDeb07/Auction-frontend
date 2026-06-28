@@ -1,0 +1,35 @@
+.live-feed {
+  display: flex;
+  flex-direction: column;
+  height: 26.25rem;
+  padding: 1rem;
+  background: var(--bg-card);
+  border: 1px solid var(--bg-secondary);
+  border-radius: 0.75rem;
+}
+
+.live-feed__title {
+  margin: 0 0 0.5rem;
+  padding-bottom: 0.25rem;
+  border-bottom: 1px solid var(--bg-secondary);
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.live-feed__stream {
+  flex: 1;
+  overflow-y: auto;
+  font-family: ui-monospace, monospace;
+  font-size: 0.875rem;
+}
+
+.live-feed__entry {
+  padding: 0.125rem 0;
+  border-bottom: 1px solid var(--bg-panel);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}

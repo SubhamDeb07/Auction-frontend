@@ -1,0 +1,74 @@
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background: rgba(0, 0, 0, 0.8);
+}
+
+.modal {
+  width: 100%;
+  max-width: 24rem;
+  padding: 1.5rem;
+  border-radius: 0.75rem;
+  background: var(--bg-card);
+  border: 1px solid var(--bg-secondary);
+  text-align: center;
+}
+
+.modal--danger {
+  border-color: #7f1d1d;
+}
+
+.modal__title {
+  margin: 0 0 1rem;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--accent-yellow);
+}
+
+.modal__title--danger {
+  color: var(--accent-red);
+}
+
+.modal__text {
+  margin: 0 0 1rem;
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}
+
+.modal__actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.modal__btn {
+  padding: 0.625rem;
+  border: none;
+  border-radius: 0.5rem;
+  font-weight: 700;
+  color: white;
+}
+
+.modal__btn--confirm {
+  background: var(--accent-emerald);
+}
+
+.modal__btn--danger {
+  background: var(--accent-red);
+}
+
+.modal__btn--cancel {
+  background: var(--bg-secondary);
+}
+
+.modal__wait {
+  font-size: 0.75rem;
+  color: var(--accent-blue);
+  font-weight: 600;
+  animation: pulse 1s infinite;
+}

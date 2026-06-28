@@ -1,0 +1,115 @@
+.bidding-hud {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  padding: 1.5rem;
+  border-radius: 0.75rem;
+  border: 1px solid var(--bg-secondary);
+  background: var(--bg-panel);
+}
+
+.bidding-hud__label {
+  margin: 0;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.bidding-hud__price {
+  margin: 0.25rem 0;
+  font-size: 3rem;
+  font-weight: 900;
+  color: var(--accent-yellow);
+}
+
+.bidding-hud__price-unit {
+  font-size: 1.125rem;
+  color: var(--text-muted);
+}
+
+.bidding-hud__bidder {
+  margin: 0 0 1.5rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.bidding-hud__timer-wrap {
+  position: relative;
+  width: 6rem;
+  height: 6rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+}
+
+.bidding-hud__timer-ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 9999px;
+  border: 4px solid var(--bg-secondary);
+}
+
+.bidding-hud__timer {
+  font-size: 1.875rem;
+  font-weight: 900;
+}
+
+.bidding-hud__timer--warning {
+  color: var(--accent-red);
+  animation: pulse 1s infinite;
+}
+
+.bidding-hud__timer--normal {
+  color: var(--accent-yellow);
+}
+
+.bidding-hud__timer--idle {
+  color: #4b5563;
+}
+
+.bidding-hud__actions {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.bidding-hud__bid-btn {
+  width: 100%;
+  padding: 1rem;
+  border: none;
+  border-radius: 0.75rem;
+  background: var(--accent-yellow);
+  color: black;
+  font-size: 1.125rem;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.bidding-hud__bid-btn:disabled {
+  opacity: 0.3;
+  pointer-events: none;
+}
+
+.bidding-hud__hammer-btn {
+  width: 100%;
+  padding: 0.5rem;
+  border: none;
+  border-radius: 0.5rem;
+  background: var(--accent-red);
+  color: white;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
